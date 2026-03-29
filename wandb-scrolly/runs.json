@@ -1,0 +1,33 @@
+[
+  {
+    "id": "RUN-6271",
+    "model": "gpt4o",
+    "status": "running",
+    "latency": "1s",
+    "time": "Just now",
+    "config": {
+      "model": "gpt4o",
+      "agents": "Writer",
+      "expectedTime": "1s",
+      "prompt": "Did it work?"
+    }
+  },
+  {
+    "id": "RUN-2847",
+    "model": "GPT-4o-mini",
+    "status": "success",
+    "latency": "1.2s",
+    "time": "2 min ago",
+    "config": {
+      "prompt": "Extract three financial risks."
+    }
+  },
+  {
+    "id": "RUN-2846",
+    "model": "Claude-3.5",
+    "status": "success",
+    "latency": "0.8s",
+    "time": "5 min ago",
+    "config": {}
+  }
+]
